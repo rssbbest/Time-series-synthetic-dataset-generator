@@ -1,0 +1,4 @@
+# Environment variables and credentials
+.env
+kaggle.json
+*.env
